@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://umang-eng.github.io/Privacy_policy_OneDay/sitemap.xml

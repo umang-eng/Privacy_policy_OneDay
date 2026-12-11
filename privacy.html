@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — OneDay</title>
+  <meta name="description" content="Official Privacy Policy for OneDay (com.dayone.dayone). Learn how your habits, tasks, journal, notifications, Google Play Billing, and optional ads are handled." />
+  <link rel="canonical" href="https://umang-eng.github.io/Privacy_policy_OneDay/privacy.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Privacy Policy — OneDay" />
+  <meta property="og:description" content="Offline-first privacy practices for OneDay (com.dayone.dayone)." />
+  <meta property="og:url" content="https://umang-eng.github.io/Privacy_policy_OneDay/privacy.html" />
+  <link rel="icon" type="image/png" href="assets/oneday-icon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-inner" aria-label="Primary navigation">
+      <a class="brand" href="index.html">
+        <img src="assets/oneday-icon.png" alt="OneDay app icon" width="30" height="30" />
+        <span>OneDay</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Overview</a>
+        <a href="privacy.html" aria-current="page">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="subscriptions.html">OneDay Plus</a>
+        <a href="data-deletion.html">Data Deletion</a>
+        <a href="support.html">Support</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container container-narrow">
+    <div class="doc-header">
+      <h1>Privacy Policy — OneDay</h1>
+      <p class="doc-meta">
+        Effective Date: 2026-12-11 &middot; Package: <code>com.dayone.dayone</code> &middot;
+        Developer: Umang Bhut (<a href="mailto:umangbhut10@gmail.com">umangbhut10@gmail.com</a>)
+      </p>
+    </div>
+
+    <section class="glass-card doc-section">
+      <h2>1. Developer Identity &amp; Overview</h2>
+      <p>
+        OneDay (Android package <code>com.dayone.dayone</code>) is developed and published by <strong>Umang Bhut</strong>.
+        OneDay is an offline-first daily life tracker. We do not require account creation, login, or cloud registration,
+        and we do not operate a backend server or remote user database.
+      </p>
+    </section>
+
+    <section class="glass-card doc-section">
+      <h2>2. Information Stored Exclusively on Your Device</h2>
+      <p>All personal productivity and wellness records you create in OneDay are stored locally on your device using JSON files in app-private storage and Android <code>SharedPreferences</code>:</p>
+      <ul>
+        <li>Habits, habit completion history, and streaks</li>
+        <li>Tasks, categories, routines, and personal goals</li>
+        <li>Hydration logs, mood entries, focus timer sessions, and personal journal notes</li>
+        <li>App preferences (display name, language, reminder schedules, widget configuration)</li>
+        <li>Local 200-day consistency reward progress and cached subscription entitlement status</li>
+      </ul>
+      <p>Android system cloud auto-backup is disabled (<code>android:allowBackup="false"</code>) so your private records are not automatically uploaded by Android backup.</p>
+    </section>
+
+    <section class="glass-card doc-section">
+      <h2>3. Information Processed by Third-Party Services</h2>
+      <p>While core features work 100% offline, two optional Google Play / Google services may process limited data when active:</p>
+      <ul>
+        <li><strong>Google Play Billing (<code>in_app_purchase</code>):</strong> Used for optional <strong>OneDay Plus</strong> (<code>dayone_plus</code>) subscriptions. Google Play processes your Google account, payment method, and purchase token/order history. OneDay never collects or stores card numbers or UPI credentials.</li>
+        <li><strong>Google AdMob (<code>google_mobile_ads</code>) &amp; UMP Consent:</strong> Currently disabled in the current build (<code>adsEnabled = false</code>). When enabled in future free-tier builds, AdMob may process Advertising ID, IP-derived approximate location, and ad interaction diagnostics under <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google's Privacy Policy</a>. Users with an active OneDay Plus subscription or unlocked 200-day consistency reward do not receive ads.</li>
+      </ul>
+    </section>
+
+    <section class="glass-card doc-section">
+      <h2>4. Permissions Used</h2>
+      <ul>
+        <li><code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code>: Used only for optional Google Play Billing, optional AdMob ads (when enabled), and opening legal/support links you tap.</li>
+        <li><code>POST_NOTIFICATIONS</code>, <code>RECEIVE_BOOT_COMPLETED</code>, <code>VIBRATE</code>: Used only when you enable local habit, routine, or hydration reminders. Reminders are scheduled locally on your device.</li>
+      </ul>
+    </section>
+
+    <section class="glass-card doc-section">
+      <h2>5. Backups, Sharing &amp; External Links</h2>
+      <p>
+        You may voluntarily export a local JSON backup using the Android file picker or share text summaries via Android's share sheet.
+        Data is only shared when you explicitly initiate an export or share action.
+      </p>
+    </section>
+
+    <section class="glass-card doc-section">
+      <h2>6. Data Retention, Deletion &amp; Your Privacy Rights</h2>
+      <p>
+        Because OneDay stores your records locally on your device, you have full control over retention and deletion at any time.
+        You can delete all app data inside the app via <strong>Settings &rarr; Data &amp; Privacy &rarr; Reset All Data</strong>,
+        or by uninstalling OneDay. See our <a href="data-deletion.html">Data Retention &amp; Deletion Guide</a> for step-by-step instructions.
+      </p>
+    </section>
+
+    <section class="glass-card doc-section">
+      <h2>7. Children's Privacy</h2>
+      <p>
+        OneDay is a general-audience productivity application and is not directed at children under 13 (or the applicable age of digital consent in your region).
+        We do not knowingly collect personal information from children.
+      </p>
+    </section>
+
+    <section class="glass-card doc-section">
+      <h2>8. Changes to This Policy &amp; Contact</h2>
+      <p>
+        We may update this Privacy Policy as features evolve. Material changes will be reflected by updating the Effective Date above.
+        For privacy questions or requests, contact <a href="mailto:umangbhut10@gmail.com">umangbhut10@gmail.com</a>.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>&copy; 2026 OneDay (<code>com.dayone.dayone</code>)</span>
+      <div class="footer-links">
+        <a href="index.html">Overview</a>
+        <a href="terms.html">Terms</a>
+        <a href="subscriptions.html">Subscriptions</a>
+        <a href="data-deletion.html">Data Deletion</a>
+        <a href="support.html">Support</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
